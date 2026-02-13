@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/estilos.css">
+</head>
+<header class="bg-black rounded p-2 flex justify-between items-center relative z-50">
+    <h2 class="text-white text-2xl font-bold text-left ml-4">CodeCraftGPT</h2>
+    
+    <!-- Botones Desktop/Tablet (Visibles en md+) -->
+    <div class="hidden md:flex items-center gap-6 mr-4">
+        <a href="#" class="text-white font-bold hover:text-gray-300 transition">Acerca de</a>
+        <button class="open-modal-btn text-black bg-white rounded-full px-6 py-2 font-bold hover:scale-105 transition">Ingresa al curso</button>
+    </div>
+
+    <!-- Botón Hamburguesa (Solo visible en móviles/sm) -->
+    <button id="menu-btn" class="text-white p-2 focus:outline-none md:hidden mr-4">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+    </button>
+</header>
+
+<!-- Menú Pantalla Completa (Oculto por defecto, slide down) -->
+<div id="mobile-menu" class="fixed inset-0 bg-black z-40 transform -translate-y-full transition-transform duration-500 ease-in-out flex flex-col items-center justify-center gap-8 md:hidden">
+    <!-- Opcional: Espacio para no tapar el header si se desea, o padding -->
+    <button class="text-white text-2xl font-bold hover:text-gray-300 transition">Acerca de</button>
+    <button class="open-modal-btn text-black bg-white rounded-full p-4 text-xl font-bold hover:scale-105 transition">Ingresa al curso</button>
+</div>
+<body class="bg-black">
+
+    <section>
+        <div class="hero-bg flex flex-col items-center justify-center opacity-90 m-4 rounded-2xl shadow-2xl
+                    py-20 px-4 
+                    md:py-32 md:px-10 
+                    lg:items-start lg:justify-end lg:py-20 lg:px-20 lg:min-h-[600px] lg:text-left">
+            
+            <div class="w-full lg:w-3/5 flex flex-col items-center lg:items-start text-center lg:text-left">
+                <h1 class="text-4xl lg:text-6xl font-bold text-white">Domina CSS desde cero</h1>
+                <p class="text-white mt-4 p-2 text-lg">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.</p>
+                <button class="open-modal-btn text-black bg-white rounded-full p-4 mt-4 font-bold hover:scale-105 transition">Inscribirse ahora</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section>
+        <div class="text-left m-2 p-2">
+            <h2 class="text-white font-bold text-3xl md:text-4xl">¿Qué aprenderás?</h2>
+            <p class="text-white">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.</p>
+        </div>
+        <div class="flex flex-wrap gap-6 p-6 w-full justify-center">
+  
+            <div class="bg-gray-800 rounded-xl p-6 shadow-lg hover:scale-105 transition transform w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] flex flex-col items-start text-left">
+                <img src="./img/code-alt.svg" alt="CSS" class="w-12 h-12 mb-4">
+                <h3 class="text-white text-xl font-semibold mb-2">CSS</h3>
+                <p class="text-gray-300">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                </p>
+            </div>
+
+            <div class="bg-gray-800 rounded-xl p-6 shadow-lg hover:scale-105 transition transform w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] flex flex-col items-start text-left">
+                <img src="./img/file.svg" alt="CSS" class="w-12 h-12 mb-4">
+                <h3 class="text-white text-xl font-semibold mb-2">CSS</h3>
+                <p class="text-gray-300">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                </p>
+            </div>
+
+            <div class="bg-gray-800 rounded-xl p-6 shadow-lg hover:scale-105 transition transform w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] flex flex-col items-start text-left">
+                <img src="./img/palette.svg" alt="CSS" class="w-12 h-12 mb-4">
+                <h3 class="text-white text-xl font-semibold mb-2">CSS</h3>
+                <p class="text-gray-300">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                </p>
+            </div>
+
+        </div>
+    </section>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-24 relative overflow-hidden">
+        <!-- Decorative Background Glow -->
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full max-w-7xl pointer-events-none">
+            <div class="absolute top-1/4 left-1/4 w-64 h-64 bg-blue-500/20 rounded-full blur-[100px]"></div>
+            <div class="absolute bottom-1/4 right-1/4 w-64 h-64 bg-purple-500/20 rounded-full blur-[100px]"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-blue-400 font-semibold tracking-wider text-sm uppercase">Comunidad</span>
+                <h2 class="text-white font-bold text-4xl md:text-5xl mt-2 mb-4">Lo que dicen nuestros estudiantes</h2>
+                <p class="text-gray-400 text-lg max-w-2xl mx-auto">Únete a cientos de desarrolladores que han transformado su carrera con CodeCraftGPT.</p>
+            </div>
+            
+            <div class="flex flex-wrap justify-center gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-8 shadow-xl flex flex-col items-center text-center w-full md:w-[calc(50%-1.5rem)] lg:w-[calc(33.33%-1.5rem)] hover:bg-white/10 hover:-translate-y-2 transition-all duration-300 group">
+                    <div class="relative mb-6">
+                        <div class="w-20 h-20 rounded-full p-[2px] bg-gradient-to-tr from-blue-400 to-purple-500">
+                             <img src="https://i.pravatar.cc/150?img=33" alt="Juan Silva" class="w-full h-full rounded-full object-cover border-2 border-black">
+                        </div>
+                        <div class="absolute -bottom-2 -right-2 bg-blue-500 text-white p-1.5 rounded-full border-2 border-black">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z"></path></svg>
+                        </div>
+                    </div>
+                    
+                    <div class="flex gap-1 text-amber-400 mb-6">
+                         <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                         <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                         <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                         <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                         <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                    </div>
+
+                    <p class="text-gray-300 mb-6 italic leading-relaxed">"La metodología es brillante. Pasé de ver tutoriales sueltos a entender realmente cómo funciona CSS y flexbox. Mi portafolio se ve profesional gracias a este curso."</p>
+                    
+                    <div>
+                        <h4 class="text-white font-bold text-lg group-hover:text-blue-400 transition">Juan Silva</h4>
+                        <span class="text-gray-500 text-sm">Desarrollador Junior</span>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-8 shadow-xl flex flex-col items-center text-center w-full md:w-[calc(50%-1.5rem)] lg:w-[calc(33.33%-1.5rem)] hover:bg-white/10 hover:-translate-y-2 transition-all duration-300 group">
+                    <div class="relative mb-6">
+                        <div class="w-20 h-20 rounded-full p-[2px] bg-gradient-to-tr from-purple-400 to-pink-500">
+                             <img src="https://i.pravatar.cc/150?img=9" alt="María Lopez" class="w-full h-full rounded-full object-cover border-2 border-black">
+                        </div>
+                        <div class="absolute -bottom-2 -right-2 bg-purple-500 text-white p-1.5 rounded-full border-2 border-black">
+                           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+                        </div>
+                    </div>
+                    
+                    <div class="flex gap-1 text-amber-400 mb-6">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                    </div>
+
+                    <p class="text-gray-300 mb-6 italic leading-relaxed">"Lo que más me gusta es lo actualizado que está todo. Aprendí las nuevas propiedades de CSS que nadie más enseña. 100% recomendado si quieres destacar."</p>
+                    
+                    <div>
+                        <h4 class="text-white font-bold text-lg group-hover:text-purple-400 transition">María Lopez</h4>
+                        <span class="text-gray-500 text-sm">Diseñadora UI</span>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-8 shadow-xl flex flex-col items-center text-center w-full md:w-[calc(50%-1.5rem)] lg:w-[calc(33.33%-1.5rem)] hover:bg-white/10 hover:-translate-y-2 transition-all duration-300 group">
+                    <div class="relative mb-6">
+                        <div class="w-20 h-20 rounded-full p-[2px] bg-gradient-to-tr from-green-400 to-teal-500">
+                             <img src="https://i.pravatar.cc/150?img=12" alt="Alex Chen" class="w-full h-full rounded-full object-cover border-2 border-black">
+                        </div>
+                         <div class="absolute -bottom-2 -right-2 bg-green-500 text-white p-1.5 rounded-full border-2 border-black">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                        </div>
+                    </div>
+                    
+                    <div class="flex gap-1 text-amber-400 mb-6">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                    </div>
+
+                    <p class="text-gray-300 mb-6 italic leading-relaxed">"Nunca creí que pudiera programar tan rápido. El soporte de la comunidad es increíble y siempre hay alguien dispuesto a ayudar. ¡Gracias CodeCraft!"</p>
+                    
+                    <div>
+                        <h4 class="text-white font-bold text-lg group-hover:text-green-400 transition">Alex Chen</h4>
+                        <span class="text-gray-500 text-sm">Frontend Dev</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Formulario -->
+    <div id="registration-modal" class="fixed inset-0 bg-black/80 z-50 flex justify-center items-center hidden opacity-0 transition-opacity duration-300">
+        <div class="bg-gray-900 p-8 rounded-2xl shadow-2xl w-full max-w-md relative border border-gray-700 mx-4">
+            <!-- Botón Cerrar -->
+            <button id="close-modal-btn" class="absolute top-4 right-4 text-gray-400 hover:text-white">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+            
+            <h2 class="text-2xl font-bold text-white mb-6 text-center">¡Únete al Curso!</h2>
+            
+            <form class="flex flex-col gap-4">
+                <div>
+                    <label class="block text-gray-300 mb-2 text-sm">Nombre Completo</label>
+                    <input type="text" placeholder="Ej. Juan Pérez" class="w-full p-3 rounded-lg bg-gray-800 text-white border border-gray-600 focus:border-blue-500 focus:outline-none transition">
+                </div>
+                <div>
+                    <label class="block text-gray-300 mb-2 text-sm">Correo Electrónico</label>
+                    <input type="email" placeholder="ejemplo@correo.com" class="w-full p-3 rounded-lg bg-gray-800 text-white border border-gray-600 focus:border-blue-500 focus:outline-none transition">
+                </div>
+                <button type="submit" class="bg-white text-black font-bold py-3 px-6 rounded-full hover:bg-gray-200 transition mt-4">Enviar Registro</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        // Elementos del Modal
+        const modal = document.getElementById('registration-modal');
+        const openModalBtns = document.querySelectorAll('.open-modal-btn');
+        const closeModalBtn = document.getElementById('close-modal-btn');
+
+        // Menú Hamburguesa
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('-translate-y-full');
+        });
+
+        // Abrir Modal con cualquier botón
+        openModalBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                modal.classList.remove('hidden');
+                // Timeout para permitir que la transición de opacidad funcione
+                setTimeout(() => {
+                    modal.classList.remove('opacity-0');
+                    if (!mobileMenu.classList.contains('-translate-y-full')) {
+                        mobileMenu.classList.add('-translate-y-full'); // Cierra menú móvil si está abierto
+                    }
+                }, 10);
+            });
+        });
+
+        // Cerrar Modal
+        function closeModal() {
+            modal.classList.add('opacity-0');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 300); // Espera a que termine la transición
+        }
+
+        closeModalBtn.addEventListener('click', closeModal);
+
+        // Cerrar al hacer click fuera del modal
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+    </script>
+    <footer class="bg-gray-900 w-full mt-8">
+        <div class="flex flex-wrap w-full px-6 py-6 justify-between items-center gap-4">
+          <nav class="flex-1">
+            <ul class="flex flex-wrap gap-6">
+              <li><a class="text-white hover:text-amber-400 transition" href="#">Inicio</a></li>
+              <li><a class="text-white hover:text-amber-400 transition" href="#">Cursos</a></li>
+              <li><a class="text-white hover:text-amber-400 transition" href="#">Contacto</a></li>
+              <p class="text-white">Todos los derechos reservados &copy; 2023</p>
+            </ul>
+          </nav>
+        </div>
+    </footer>
+</body>
+</html>
